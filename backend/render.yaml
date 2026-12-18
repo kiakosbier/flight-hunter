@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: flight-hunter-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: APP_CURRENCY
+        value: BRL
+      - key: APP_MARKET
+        value: BR
+      - key: DATABASE_URL
+        value: sqlite:///./data/flight_hunter.db
+      - key: CORS_ORIGINS
+        value: https://SEU-FRONTEND.pages.dev
+      - key: IGNAV_API_KEY
+        sync: false
+      - key: API_KEY
+        generateValue: true
