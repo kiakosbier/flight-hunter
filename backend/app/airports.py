@@ -1,0 +1,10 @@
+REGIONS={
+ 'WORLD':['SCL','EZE','LIM','BOG','MEX','PTY','JFK','MIA','LAX','YYZ','LIS','MAD','CDG','LHR','FRA','AMS','IST','DXB','CPT','CAI','BKK','NRT','HND','SIN','SYD','AKL'],
+ 'SOUTH_AMERICA':['SCL','EZE','LIM','BOG','MVD','ASU','PTY'],
+ 'NORTH_AMERICA':['MEX','PTY','JFK','MIA','LAX','YYZ','YUL'],
+ 'EUROPE':['LIS','MAD','CDG','LHR','FRA','AMS','FCO','IST','WAW','VIE','PRG'],
+ 'AFRICA':['CPT','JNB','CAI','CMN','NBO'],
+ 'ASIA':['BKK','NRT','HND','SIN','ICN','DEL','KUL'],
+ 'MIDDLE_EAST':['DXB','DOH','AUH','AMM'],
+ 'OCEANIA':['SYD','MEL','AKL']
+}
